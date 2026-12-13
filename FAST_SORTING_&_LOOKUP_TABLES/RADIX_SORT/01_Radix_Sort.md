@@ -51,7 +51,7 @@ def radix_sort(arr):
         exp *= 10
 
     return arr
-'''python
+
 
 # 🚀 Example Usage
 if __name__ == "__main__":
@@ -59,8 +59,6 @@ if __name__ == "__main__":
     print("Original Array:", sample_data)
     sorted_data = radix_sort(sample_data)
     print("Sorted Array:  ", sorted_data)
-
-
 
 ---
 🚀 **Happy Coding!** Feel free to clone this repository and practice these methods.
