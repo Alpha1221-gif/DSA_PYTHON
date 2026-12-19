@@ -138,3 +138,10 @@ In the table below, `n` is the number of nodes and `h` is the height of the bina
 - **Decision trees**: Machine learning models and rule engines branch on yes/no conditions at each node.
 - **Spatial partitioning**: Binary Space Partitioning (BSP) trees organize 2D and 3D scenes for rendering and collision detection in games.
 - **Foundation for specialized trees**: Binary Search Trees (BSTs), AVL trees, and Red-Black trees all build directly on the binary tree structure.
+---
+🚀 **Happy Coding!** Feel free to clone this repository and practice these methods.
+
+
+## 📝 License
+
+This project is open-source and available under the [MIT License](LICENSE).
