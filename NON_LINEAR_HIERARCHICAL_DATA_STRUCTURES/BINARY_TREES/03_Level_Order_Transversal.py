@@ -1,4 +1,4 @@
-# ---- // | \\  CODE  // | \\ ---- #
+# ---- // | \\  CODE 1  // | \\ ---- #
 
 from collections import deque
 
@@ -62,3 +62,63 @@ root.right.set_children(None, 5)
 print("Level-order (Top -> Bottom, Left -> Right): ", end="")
 print_levelorder(root)
 print()
+
+
+# ---- // | \\  CODE 2 // | \\ ---- #
+from collections import deque
+
+
+class Node:
+
+  def __init__(self, value):
+    self.value = value
+    self.left = None
+    self.right = None
+
+  def set_children(self, left_val=None, right_val=None):
+    """Helper method to easily add left and right child values at once."""
+    if left_val is not None:
+      self.left = Node(left_val)
+    if right_val is not None:
+      self.right = Node(right_val)
+
+
+# ---------------------------------------------------------
+# LEVEL-ORDER TRAVERSAL: One Level Per Line
+# ---------------------------------------------------------
+def print_levelorder(root):
+  if root is None:
+    return
+
+  queue = deque([root])
+
+  while queue:
+    # 1. Count how many nodes are on the current level
+    level_size = len(queue)
+
+    # 2. Process ONLY the nodes for this level
+    for _ in range(level_size):
+      current = queue.popleft()
+      print(current.value, end=" ")
+
+      if current.left is not None:
+        queue.append(current.left)
+      if current.right is not None:
+        queue.append(current.right)
+
+    # 3. Move to a new line after finishing the level
+    print()
+
+
+# --- Example Usage ---
+root = Node(1)
+root.set_children(2, 3)
+root.left.set_children(4, 5)
+root.right.set_children(None, 6)
+
+print_levelorder(root)
+
+'''Level-order (Top -> Bottom, Left -> Right): 1 2 3 4 5 
+1 
+2 3 
+4 5 6 '''
