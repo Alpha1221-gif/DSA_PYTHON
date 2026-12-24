@@ -8,7 +8,7 @@ class Node:
         self.right = None
 
 
-def insert(root, value):
+def insert(value,root=None):
     # Empty spot found: create and return the new node
     if root is None:
         return Node(value)
